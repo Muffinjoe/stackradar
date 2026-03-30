@@ -76,7 +76,7 @@ export default function AffiliateBox({
 
         <a
           href={buttonUrl}
-          className="mt-1 inline-flex w-full items-center justify-center rounded-lg bg-gray-900 px-5 py-2.5 text-sm font-medium text-white transition-colors hover:bg-gray-800"
+          className="mt-1 inline-flex w-full items-center justify-center rounded-lg bg-blue-600 px-5 py-2.5 text-sm font-medium text-white transition-colors hover:bg-blue-700"
         >
           {buttonText}
         </a>

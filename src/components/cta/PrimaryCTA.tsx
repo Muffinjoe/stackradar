@@ -33,8 +33,8 @@ export default function PrimaryCTA({
         href={buttonUrl}
         className={`mt-5 inline-flex items-center gap-2 rounded-lg px-5 py-2.5 text-sm font-medium transition-colors ${
           isHighlight
-            ? 'bg-blue-600 text-white hover:bg-blue-700'
-            : 'bg-gray-900 text-white hover:bg-gray-800'
+            ? 'bg-blue-700 text-white hover:bg-blue-800'
+            : 'bg-blue-600 text-white hover:bg-blue-700'
         }`}
       >
         {buttonText}

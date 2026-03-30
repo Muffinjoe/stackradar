@@ -24,7 +24,7 @@ export default function TryToolBox({
       </div>
       <a
         href={buttonUrl}
-        className="flex-shrink-0 self-center rounded-md bg-gray-900 px-3.5 py-1.5 text-xs font-medium text-white transition-colors hover:bg-gray-800"
+        className="flex-shrink-0 self-center rounded-md bg-blue-600 px-3.5 py-1.5 text-xs font-medium text-white transition-colors hover:bg-blue-700"
       >
         {buttonText}
       </a>

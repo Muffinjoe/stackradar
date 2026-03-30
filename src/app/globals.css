@@ -69,13 +69,13 @@ body {
   color: #111827;
 }
 
-.prose-article a {
+.prose-article a:not([class]) {
   color: #2563eb;
   text-decoration: underline;
   text-underline-offset: 2px;
 }
 
-.prose-article a:hover {
+.prose-article a:not([class]):hover {
   color: #1d4ed8;
 }
 
