@@ -86,16 +86,58 @@ export default function HomePage() {
       </section>
 
       {/* Bottom CTA */}
-      <section className="bg-gray-900 text-white py-16">
-        <div className="mx-auto max-w-3xl px-4 text-center">
-          <h2 className="text-3xl font-bold mb-4">
-            Find your next unfair advantage
+      <section className="relative overflow-hidden bg-gradient-to-br from-gray-900 via-gray-900 to-blue-950 text-white py-20 sm:py-28">
+        {/* Background decoration */}
+        <div className="absolute inset-0 overflow-hidden pointer-events-none">
+          <div className="absolute -top-24 -right-24 h-96 w-96 rounded-full bg-blue-500/10 blur-3xl" />
+          <div className="absolute -bottom-24 -left-24 h-96 w-96 rounded-full bg-indigo-500/10 blur-3xl" />
+          <div className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 h-64 w-64 rounded-full bg-blue-600/5 blur-2xl" />
+        </div>
+
+        <div className="relative mx-auto max-w-3xl px-4 text-center">
+          <div className="inline-flex items-center gap-2 rounded-full border border-white/10 bg-white/5 px-4 py-1.5 mb-8">
+            <span className="h-2 w-2 rounded-full bg-blue-400 animate-pulse" />
+            <span className="text-xs font-medium text-blue-300 tracking-wide">
+              Updated every week
+            </span>
+          </div>
+
+          <h2 className="text-4xl sm:text-5xl font-bold tracking-tight leading-tight">
+            Find your next
+            <span className="block bg-gradient-to-r from-blue-400 via-blue-300 to-indigo-400 bg-clip-text text-transparent">
+              unfair advantage
+            </span>
           </h2>
-          <p className="text-gray-400 text-lg mb-8">
+
+          <p className="mt-6 text-lg text-gray-400 leading-relaxed max-w-xl mx-auto">
             StackRadar surfaces the tools, trends, and opportunities that give
             builders an edge. No noise. No fluff. Just signal.
           </p>
-          <EmailSignup variant="inline" />
+
+          <div className="mt-10 max-w-md mx-auto">
+            <EmailSignup variant="minimal" />
+          </div>
+
+          <div className="mt-8 flex items-center justify-center gap-6 text-sm text-gray-500">
+            <span className="flex items-center gap-1.5">
+              <svg className="h-4 w-4 text-green-400" fill="none" viewBox="0 0 24 24" strokeWidth={2} stroke="currentColor">
+                <path strokeLinecap="round" strokeLinejoin="round" d="M5 13l4 4L19 7" />
+              </svg>
+              Free forever
+            </span>
+            <span className="flex items-center gap-1.5">
+              <svg className="h-4 w-4 text-green-400" fill="none" viewBox="0 0 24 24" strokeWidth={2} stroke="currentColor">
+                <path strokeLinecap="round" strokeLinejoin="round" d="M5 13l4 4L19 7" />
+              </svg>
+              No spam
+            </span>
+            <span className="flex items-center gap-1.5">
+              <svg className="h-4 w-4 text-green-400" fill="none" viewBox="0 0 24 24" strokeWidth={2} stroke="currentColor">
+                <path strokeLinecap="round" strokeLinejoin="round" d="M5 13l4 4L19 7" />
+              </svg>
+              Unsubscribe anytime
+            </span>
+          </div>
         </div>
       </section>
     </>
