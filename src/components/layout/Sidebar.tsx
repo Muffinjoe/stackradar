@@ -29,9 +29,8 @@ interface SidebarProps {
 
 export default function Sidebar({ className = '' }: SidebarProps) {
   return (
-    <aside className={`space-y-8 ${className}`}>
-      {/* Trending Tools */}
-      <div className="sticky top-24">
+    <div className={`space-y-6 ${className}`}>
+      <div>
         <div className="rounded-xl border border-gray-200 bg-white p-6">
           <h3 className="text-sm font-semibold uppercase tracking-wider text-gray-500 mb-5">
             Trending Tools
@@ -79,6 +78,6 @@ export default function Sidebar({ className = '' }: SidebarProps) {
           </p>
         </div>
       </div>
-    </aside>
+    </div>
   );
 }

@@ -13,6 +13,14 @@ export interface ContentSection {
   videoId?: string; // for youtube
 }
 
+export interface AffiliateInfo {
+  url: string;
+  code: string;
+  discount: string;
+  expiry: string;
+  productName: string;
+}
+
 export interface Article {
   id: string;
   slug: string;
@@ -29,9 +37,13 @@ export interface Article {
   ctaText: string;
   ctaUrl: string;
   body: ContentSection[];
+  affiliate?: AffiliateInfo;
 }
 
+import generatedArticles from './generated-articles.json';
+
 export const articles: Article[] = [
+  ...(generatedArticles as Article[]),
   {
     id: '1',
     slug: 'ai-tool-helping-marketers-spot-trends-before-they-explode',

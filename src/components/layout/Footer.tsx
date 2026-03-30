@@ -12,8 +12,8 @@ const categories = [
 const company = [
   { label: 'About', href: '/about' },
   { label: 'Contact', href: '/contact' },
-  { label: 'Advertise', href: '/advertise' },
-  { label: 'Privacy', href: '/privacy' },
+  { label: 'Privacy Policy', href: '/privacy' },
+  { label: 'Terms of Service', href: '/terms' },
 ];
 
 const follow = [
