@@ -1,4 +1,5 @@
 import Link from 'next/link';
+import Image from 'next/image';
 import { formatDate } from '@/lib/utils';
 import { getCategoryBySlug } from '@/data/categories';
 import CategoryBadge from '@/components/ui/CategoryBadge';
@@ -16,9 +17,21 @@ export default function FeaturedArticle({ article }: FeaturedArticleProps) {
     <article className="group overflow-hidden rounded-2xl border border-gray-200 bg-white transition-shadow duration-200 hover:shadow-xl hover:shadow-gray-200/60">
       <div className="grid grid-cols-1 lg:grid-cols-2">
         <Link href={href} className="block">
-          <div className="aspect-video lg:aspect-auto lg:h-full min-h-[280px] w-full bg-gray-100 img-placeholder">
-            <span className="text-gray-400">Featured image</span>
-          </div>
+          {article.heroImage && article.heroImage.startsWith('/images/') ? (
+            <div className="relative aspect-video lg:aspect-auto lg:h-full min-h-[280px] w-full overflow-hidden bg-gray-100">
+              <Image
+                src={article.heroImage}
+                alt={article.title}
+                fill
+                className="object-cover object-top"
+                priority
+              />
+            </div>
+          ) : (
+            <div className="aspect-video lg:aspect-auto lg:h-full min-h-[280px] w-full bg-gray-100 img-placeholder">
+              <span className="text-gray-400">Featured image</span>
+            </div>
+          )}
         </Link>
 
         <div className="flex flex-col justify-center p-8 lg:p-12">

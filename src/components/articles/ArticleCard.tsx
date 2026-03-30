@@ -1,4 +1,5 @@
 import Link from 'next/link';
+import Image from 'next/image';
 import { formatDate } from '@/lib/utils';
 import { getCategoryBySlug } from '@/data/categories';
 import CategoryBadge from '@/components/ui/CategoryBadge';
@@ -15,9 +16,20 @@ export default function ArticleCard({ article }: ArticleCardProps) {
   return (
     <article className="group flex flex-col overflow-hidden rounded-xl border border-gray-200 bg-white transition-shadow duration-200 hover:shadow-lg hover:shadow-gray-200/60">
       <Link href={href} className="block">
-        <div className="aspect-video w-full bg-gray-100 img-placeholder">
-          <span className="text-gray-400 text-xs">Image</span>
-        </div>
+        {article.heroImage && article.heroImage.startsWith('/images/') ? (
+          <div className="relative aspect-video w-full overflow-hidden bg-gray-100">
+            <Image
+              src={article.heroImage}
+              alt={article.title}
+              fill
+              className="object-cover object-top transition-transform duration-300 group-hover:scale-105"
+            />
+          </div>
+        ) : (
+          <div className="aspect-video w-full bg-gray-100 img-placeholder">
+            <span className="text-gray-400 text-xs">Image</span>
+          </div>
+        )}
       </Link>
 
       <div className="flex flex-1 flex-col p-5">
