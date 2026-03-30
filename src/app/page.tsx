@@ -8,9 +8,9 @@ import Link from "next/link";
 
 export default function HomePage() {
   const featured = getFeaturedArticles();
-  const recent = getRecentArticles(6);
+  const recent = getRecentArticles(22);
   const mainFeatured = featured[0];
-  const nonFeatured = recent.filter((a) => a.id !== mainFeatured?.id).slice(0, 5);
+  const nonFeatured = recent.filter((a) => a.id !== mainFeatured?.id);
 
   return (
     <>
